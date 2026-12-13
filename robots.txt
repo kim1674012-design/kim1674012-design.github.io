@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://kim1674012-design.github.io/tnk-portfolio/sitemap.xml
+
